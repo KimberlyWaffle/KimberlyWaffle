@@ -1,16 +1,18 @@
-## Hi there 👋
+# Howdy, I'm KimberlyWaffle 🛠️
 
-<!--
-**KimberlyWaffle/KimberlyWaffle** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · native Norwegian, learning German
 
-Here are some ideas to get you started:
+> Good morning. Network engineer, Ruby enjoyer. 🎸
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Quick intro
+
+- 🔭 Currently building an open-source library
+- 🌱 Learning Japanese and Turkish
+
+### Daily drivers
+
+- TypeScript
+- Python & PyTorch
+- Python, Go & Rust
+- PHP
+- Kotlin & Android
